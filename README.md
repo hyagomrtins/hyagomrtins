@@ -5,7 +5,7 @@
 ###
 
 <div align="center">
-  <img height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODg5ajM5MDRpNWY0bGV0cjZheXlueTQ2bmUwYjZyYmJmOHBkaTF2biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif"  />
+  <img height="200" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODg5ajM5MDRpNWY0bGV0cjZheXlueTQ2bmUwYjZyYmJmOHBkaTF2biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif"  />
 </div>
 
 ###
@@ -74,14 +74,13 @@
 ###
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/hyagomrtins/hyagomrtins/languages-output/languages.svg" height="150" alt="languages graph" /> <br>
   <img src="https://streak-stats.demolab.com?user=hyagomrtins&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
 ###
 
 <div align="center">
-  <img height="150" src="https://i.gifer.com/5Q13.gif"  />
+  <img height="200" src="https://i.gifer.com/5Q13.gif"  />
 </div>
 
 ###
