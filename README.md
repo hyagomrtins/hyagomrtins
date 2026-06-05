@@ -33,7 +33,7 @@
 
 ###
 
-<p align="left">🇧🇷 Software Engineering Student - 1st Semester | UNIFRAN<br>Aspiring Full-Stack Developer & UI/UX Designer<br>Tech Stack & Learning: Java, Python, JavaScript, TypeScript, HTML5, CSS3</p>
+<p align="left">🇧🇷 Software Engineering Student - 1st Semester | UNIFRAN<br>Aspiring Full-Stack Developer, AI & UI/UX Designer<br>Tech Stack & Learning: Java, Python, JavaScript, TypeScript, HTML5, CSS3</p>
 
 ###
 
