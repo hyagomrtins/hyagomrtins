@@ -33,7 +33,21 @@
 
 ###
 
-<p align="left">🇧🇷 Software Engineering Student - 1st Semester | UNIFRAN<br>Aspiring Full-Stack Developer, AI & UI/UX Designer<br>Tech Stack & Learning: Java, Python, JavaScript, TypeScript, HTML5, CSS3</p>
+<p align="left">🇧🇷 Software Engineering Student - 1st Semester | UNIFRAN
+Aspiring Full-Stack Developer, Machine Learning Specialist & UI/UX Designer
+
+Professional Objective:
+Currently building a solid foundation in web development (front-end and back-end) and artificial intelligence. Highly analytical, proactive, and a fast learner, with a strong focus on creating complete, innovative, and scalable technological solutions.
+
+Core Competencies:
+
+Languages: Java, Python, JavaScript, TypeScript, C++, HTML5, CSS3, Claude Code.
+
+Development Tools: Git, GitHub, Visual Studio Code, IntelliJ IDEA, Antigravity.
+
+Areas of Expertise: Full-Stack Development, Machine Learning, and Prompt Engineering (structuring and optimizing prompts for AI systems).
+
+Design & UI/UX: Experienced in visual identity, digital layouts, and promotional materials. Proficient in Figma, Canva, Adobe Photoshop, and 3D modeling (Blender).</p>
 
 ###
 
