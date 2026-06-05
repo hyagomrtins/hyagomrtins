@@ -37,7 +37,7 @@
 Aspiring Full-Stack Developer, Machine Learning Specialist & UI/UX Designer
 
 Professional Objective:
-Currently building a solid foundation in web development (front-end and back-end) and artificial intelligence. Highly analytical, proactive, and a fast learner, with a strong focus on creating complete, innovative, and scalable technological solutions.
+Currently building a solid foundation in development (front-end and back-end) and artificial intelligence. Highly analytical, proactive, and a fast learner, with a strong focus on creating complete, innovative, and scalable technological solutions.
 
 Core Competencies:
 
